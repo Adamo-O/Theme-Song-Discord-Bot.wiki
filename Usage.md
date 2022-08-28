@@ -11,7 +11,7 @@ Simply write `$set <YouTube link> <duration>` as a message in any text channel.
 [Click here for more information on the `$set` command.](./commands#set)
 
 ## Example
-![Setting theme song](https://user-images.githubusercontent.com/55419809/187088806-947e7bab-d013-475e-8bf9-6d2d65c8e779.png)
+![Setting theme song](https://user-images.githubusercontent.com/55419809/187098979-88650833-334c-412c-adc4-0e2045d64b84.png)
 
 *Note: Usually the bot response shows the YouTube video as an embedded link, with the video title and preview. 
 This was removed in the wiki simply to minimize image size.*
@@ -22,7 +22,7 @@ With a theme song set, a user may print their current theme song using `$print`.
 [Click here for more information on the `$print` command.](./commands#print)
 
 ## Example
-![Printing theme song](https://user-images.githubusercontent.com/55419809/187089017-d7c793b9-1b49-44ff-96f0-2def5ebf3dc1.png)
+![Printing theme song](https://user-images.githubusercontent.com/55419809/187098993-260a10c0-3e78-4690-abe1-578c80539f01.png)
 
 # Changing theme song duration
 With a theme song set, a user may change the duration of the theme song using `$set-duration`.
@@ -42,4 +42,4 @@ After running the command, the bot will not join when the user enters a voice ch
 [Click here for more information on the `$delete` command.](./commands#delete)
 
 ## Example
-![Deleting theme song](https://user-images.githubusercontent.com/55419809/187089102-cc8f5706-3c98-4765-ae81-fe4111d88925.png)
+![Deleting theme song](https://user-images.githubusercontent.com/55419809/187098931-4ab54614-832a-4424-a40c-adb0eaf45e75.png)
