@@ -12,6 +12,3 @@ Enjoy! ✌️
   - [Set](./commands#set)
   - [Set duration](./commands#set-duration)
   - [Delete](./commands#delete)
-- [Events](./events)
-  - [Ready](./commands#on_ready)
-  - [Voice channel update](./commands#on_voice_state_update)
