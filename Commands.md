@@ -37,6 +37,13 @@ Sets the user's theme song to the given link for the given duration.
   - Default is 10
   - Decimal number between 1 and 20
 
+## Usage
+
+```
+$set <YouTube link>
+$set <YouTube link> <duration>
+```
+
 ## Example
 ![Setting theme song](https://user-images.githubusercontent.com/55419809/187098979-88650833-334c-412c-adc4-0e2045d64b84.png)
 
@@ -47,6 +54,12 @@ Sets the user's theme song duration to the given decimal value.
 - Duration (seconds)
   - Decimal number between 1 and 20
 
+## Usage
+
+```
+$set-duration <duration>
+```
+
 ## Example
 ![Setting theme song duration](https://user-images.githubusercontent.com/55419809/187089264-8c039ade-641a-41b5-b468-8cb4a10f4316.png)
 
@@ -55,6 +68,12 @@ Deletes the user's theme song. The bot will no longer join the voice channel whe
 
 ## Parameters
 None
+
+## Usage
+
+```
+$delete
+```
 
 ## Example
 ![Deleting theme song](https://user-images.githubusercontent.com/55419809/187098931-4ab54614-832a-4424-a40c-adb0eaf45e75.png)
