@@ -5,8 +5,10 @@
 This Discord bot plays a unique theme song for each user when they enter a voice channel!
 
 1. Add the bot to your Discord server using [this link](https://discord.com/api/oauth2/authorize?client_id=903352344941588480&permissions=8593165328&scope=bot%20applications.commands).
-2. Follow the steps in [Setup](./setup) to get it up and running!
-3. Enjoy ✌️ 
+2. Use the command `$help` in any text channel to see what commands are available.
+3. Enjoy! ✌️ 
+
+Visit [Setup](./setup) for complete setup instructions. 
 
 ## What does this bot even do?
 
