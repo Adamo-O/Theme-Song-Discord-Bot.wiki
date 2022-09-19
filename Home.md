@@ -1,8 +1,26 @@
-Welcome to the Theme Song Discord Bot wiki! 🎵
+# Welcome to the docs! ✨ 
 
-This wiki describes how to set up the Discord bot, and what commands are usable by the bot.
+## Quick Setup
 
-Enjoy! ✌️
+This Discord bot plays a unique theme song for each user when they enter a voice channel!
+
+1. Add the bot to your Discord server using [this link](https://discord.com/api/oauth2/authorize?client_id=903352344941588480&permissions=8593165328&scope=bot%20applications.commands).
+2. Follow the steps in [Setup](./setup) to get it up and running!
+3. Enjoy ✌️ 
+
+## What does this bot even do?
+
+After setting your theme song, the bot will welcome you with the theme song you gave it, with the duration you choose!
+
+![Theme Song Bot Demo](https://media.giphy.com/media/Hdy1v6f4awaIaRpNUL/giphy.gif)
+
+## How do I use it?
+
+- Use `$set <theme-song> <duration>` to set a theme song that will play when you join a voice channel.
+  - `<theme-song>` should be a public or unlisted YouTube link.
+  - `<duration>` is any whole or decimal number between 1 and 20. The theme song will play for that many seconds!
+
+Visit the [Usage](./usage) section for full usage.
 
 # Table of Contents
 - [Setup](./setup)
@@ -12,3 +30,5 @@ Enjoy! ✌️
   - [Set](./commands#set)
   - [Set duration](./commands#set-duration)
   - [Delete](./commands#delete)
+
+Thanks for the support and enjoy! ❤️
