@@ -1,8 +1,19 @@
-# Welcome to the docs! ✨ 
+# Welcome to the Welcome Bot Docs! ✨
+
+This page outlines the documentation sections and gives an introduction to the bot if you're new here.
+
+The Welcome bot plays a unique theme song for each user when they enter a voice channel!
+
+# Table of Contents
+- [Setup](./setup)
+- [Usage](./usage)
+- [Commands](./commands)
+  - [Print](./commands#print)
+  - [Set](./commands#set)
+  - [Set duration](./commands#set-duration)
+  - [Delete](./commands#delete)
 
 ## Quick Setup
-
-This Discord bot plays a unique theme song for each user when they enter a voice channel!
 
 1. Add the bot to your Discord server using [this link](https://discord.com/api/oauth2/authorize?client_id=903352344941588480&permissions=8593165328&scope=bot%20applications.commands).
 2. Use the command `$help` in any text channel to see what commands are available.
@@ -23,14 +34,5 @@ After setting your theme song, the bot will welcome you with the theme song you 
   - `<duration>` is any whole or decimal number between 1 and 20. The theme song will play for that many seconds!
 
 Visit the [Usage](./usage) section for full usage.
-
-# Table of Contents
-- [Setup](./setup)
-- [Usage](./usage)
-- [Commands](./commands)
-  - [Print](./commands#print)
-  - [Set](./commands#set)
-  - [Set duration](./commands#set-duration)
-  - [Delete](./commands#delete)
 
 Thanks for the support and enjoy! ❤️
