@@ -1,0 +1,1 @@
+Please do not steal my bot. Be responsible and kind to each other. Thank you!
