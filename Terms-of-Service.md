@@ -18,7 +18,7 @@
 3.3.1. Post or transmit any content that is illegal, harmful, threatening, abusive,
 obscene, defamatory, hateful, discriminatory, or racially, ethnically or otherwise objectionable;
 
-3.3.2. Infringe upon any intellectual property rights or other proprietary rights of [Name of Company or Developer] or any third party;
+3.3.2. Infringe upon any intellectual property rights or other proprietary rights of Adamo Orsini or any third party;
 
 3.3.3. Engage in spamming, phishing, or other unsolicited commercial communication;
 
