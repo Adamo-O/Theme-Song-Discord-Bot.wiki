@@ -11,11 +11,11 @@ The bot should now be visible in the server, as shown below in the Member List.
 ![Theme Song Discord Bot online](https://user-images.githubusercontent.com/55419809/187087896-34af7c1d-5cef-423f-bb1e-5264c3546119.png)
 
 # Testing bot response
-To confirm that the bot is usable, enter any text channel and type `$help`. Send the message.
+To confirm that the bot is usable, enter any text channel and type `/`. 
 
-The bot should respond with a list of each command available by the bot, as shown below.
+The bot should begin suggesting a list of commands available by the bot, as shown below.
 
-![Theme Song Discord Bot $help response](https://user-images.githubusercontent.com/55419809/187088072-5575c0a0-0b2f-4cf7-b37f-7c3d4ac67fec.png)
+<img width="1492" alt="Theme Song Discord Bot / response" src="https://user-images.githubusercontent.com/55419809/217755202-516ea972-4b2b-45e7-945d-fc598b573348.png">
 
 If you see a similar result, the bot is functional!
 
