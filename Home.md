@@ -16,7 +16,7 @@ The Welcome bot plays a unique theme song for each user when they enter a voice 
 ## Quick Setup
 
 1. Add the bot to your Discord server using [this link](https://discord.com/api/oauth2/authorize?client_id=903352344941588480&permissions=8593165328&scope=bot%20applications.commands).
-2. Use the command `$help` in any text channel to see what commands are available.
+2. Use the slash command `/` in any text channel to see what commands are available.
 3. Enjoy! ✌️ 
 
 Visit [Setup](./setup) for complete setup instructions. 
@@ -29,9 +29,9 @@ After setting your theme song, the bot will welcome you with the theme song you 
 
 ## How do I use it?
 
-- Use `$set <theme-song> <duration>` to set a theme song that will play when you join a voice channel.
-  - `<theme-song>` should be a public or unlisted YouTube link.
-  - `<duration>` is any whole or decimal number between 1 and 20. The theme song will play for that many seconds!
+- Use `/set <theme-song> <duration>` to set a theme song that will play when you join a voice channel.
+  - `<theme-song>` should be a public or unlisted YouTube link. It may also be a YouTube search query, but it's less accurate.
+  - `<duration>` is optional. Choose any whole or decimal number between 1 and 20. The theme song will play for that many seconds!
 
 Visit the [Usage](./usage) section for full usage.
 
